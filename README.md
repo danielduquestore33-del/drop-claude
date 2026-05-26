@@ -8,10 +8,10 @@ This repository contains notes, scripts, and experiments created with the help o
 
 ## Features
 
-- Colaboration between human and AI
-- Small, iterative improvments
+- Collaboration between human and AI
+- Small, iterative improvements
 - Reproducible workflows
 
 ## Usage
 
-Open this folder in Claude Code and start chatting. Claude will help you write code, review changes, and open pull requets.
+Open this folder in Claude Code and start chatting. Claude will help you write code, review changes, and open pull requests.
